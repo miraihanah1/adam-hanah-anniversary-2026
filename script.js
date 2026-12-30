@@ -1,14 +1,24 @@
 "use strict";
 const byId = id => document.getElementById(id);
 const gate = byId("gate");
+const gateForm = byId("gate-form");
+const gatePassword = byId("gate-password");
+const gateError = byId("gate-error");
 const welcome = byId("welcome");
 function unlockScrapbook() {
   gate.hidden = true;
   welcome.hidden = false;
   byId("open").focus({preventScroll:true});
 }
-document.querySelectorAll(".gate-choice").forEach(button => {
-  button.addEventListener("click", unlockScrapbook);
+gateForm.addEventListener("submit", event => {
+  event.preventDefault();
+  const answer = gatePassword.value.trim().toLowerCase();
+  if (answer === "baby" || answer === "sayang") {
+    unlockScrapbook();
+  } else {
+    gateError.hidden = false;
+    gatePassword.select();
+  }
 });
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
