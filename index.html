@@ -16,17 +16,12 @@
     <div class="gate-card">
       <p class="eyebrow">A little private surprise</p>
       <h1 id="gate-title">Before you open this…</h1>
-      <p>Enter the password, sayang.</p>
-      <form id="gate-form">
-        <label for="gate-password">Password</label>
-        <input id="gate-password" type="text" autocomplete="off" autocapitalize="none">
-        <p id="gate-error" role="alert" hidden>That’s not quite right, sayang.</p>
-        <div class="gate-options" aria-label="Password choices">
-          <button class="gate-choice" type="button" data-password="sayang">Sayang ♡</button>
-          <button class="gate-choice" type="button" data-password="baby">Baby ♡</button>
-        </div>
-        <button class="primary" type="submit">Open the surprise ♡</button>
-      </form>
+      <p>Choose your favourite name, sayang.</p>
+      <div class="gate-options" aria-label="Open the scrapbook">
+        <button class="gate-choice" type="button" data-password="sayang">Sayang ♡</button>
+        <button class="gate-choice" type="button" data-password="baby">Baby ♡</button>
+      </div>
+      <p id="gate-error" role="status" hidden></p>
     </div>
   </section>
   <svg class="symbols" width="0" height="0" aria-hidden="true">

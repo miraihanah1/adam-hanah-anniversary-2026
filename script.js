@@ -1,31 +1,14 @@
 "use strict";
 const byId = id => document.getElementById(id);
 const gate = byId("gate");
-const gateForm = byId("gate-form");
-const gatePassword = byId("gate-password");
-const gateError = byId("gate-error");
 const welcome = byId("welcome");
-function unlockGate() {
+function unlockScrapbook() {
   gate.hidden = true;
   welcome.hidden = false;
-  gatePassword.value = "";
   byId("open").focus({preventScroll:true});
 }
-gateForm.addEventListener("submit", event => {
-  event.preventDefault();
-  const answer = gatePassword.value.trim().toLowerCase();
-  if (answer === "sayang" || answer === "baby") {
-    unlockGate();
-  } else {
-    gateError.hidden = false;
-    gatePassword.select();
-  }
-});
 document.querySelectorAll(".gate-choice").forEach(button => {
-  button.addEventListener("click", () => {
-    gatePassword.value = button.dataset.password;
-    unlockGate();
-  });
+  button.addEventListener("click", unlockScrapbook);
 });
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
