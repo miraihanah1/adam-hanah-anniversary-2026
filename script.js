@@ -13,7 +13,8 @@ function unlockGate() {
 }
 gateForm.addEventListener("submit", event => {
   event.preventDefault();
-  if (gatePassword.value === "Adam") {
+  const answer = gatePassword.value.trim().toLowerCase();
+  if (answer === "sayang" || answer === "baby") {
     unlockGate();
   } else {
     gateError.hidden = false;
