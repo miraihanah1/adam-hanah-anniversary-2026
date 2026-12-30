@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en-MY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff8f0">
+  <meta name="robots" content="noindex,nofollow,noimageindex">
+  <title>Adam &amp; Hanah — Six Months of Us ♡</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="content.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <section id="gate" aria-labelledby="gate-title">
+    <div class="gate-card">
+      <p class="eyebrow">A little private surprise</p>
+      <h1 id="gate-title">Before you open this…</h1>
+      <p>Enter the password, sayang.</p>
+      <form id="gate-form">
+        <label for="gate-password">Password</label>
+        <input id="gate-password" type="password" autocomplete="off">
+        <p id="gate-error" role="alert" hidden>That’s not quite right, sayang.</p>
+        <button class="primary" type="submit">Open the surprise ♡</button>
+      </form>
+    </div>
+  </section>
+  <svg class="symbols" width="0" height="0" aria-hidden="true">
+    <defs>
+      <symbol id="spark" viewBox="0 0 24 28">
+        <path fill="currentColor" d="M12 0Q13 13 24 14Q13 15 12 28Q11 15 0 14Q11 13 12 0Z"/>
+      </symbol>
+      <symbol id="heart" viewBox="0 0 48 44">
+        <path d="M23 40C21 36 -3 18 5 7C11 -2 20 5 24 15C30 -1 47 0 44 15C42 24 30 32 23 40Z" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="sprig" viewBox="0 0 190 260">
+        <g stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M7 258Q70 192 95 94M59 187Q107 147 148 147M39 211Q24 173 34 115M83 135Q128 107 149 61M98 158Q115 143 119 122M73 159Q57 124 66 80M92 112Q98 88 92 57"/>
+          <path fill="currentColor" opacity=".85" d="M56 200Q101 195 118 170Q92 170 56 200M58 185Q58 148 43 143Q40 168 58 185M41 216Q23 206 10 174Q34 185 41 216M80 144Q55 117 71 99Q81 116 80 144M96 126Q135 122 139 99Q111 106 96 126M93 100Q118 80 113 61Q95 72 93 100M35 154Q53 129 52 114Q36 122 35 154M106 155Q137 164 147 159Q142 150 106 155"/>
+          <g id="flower"><path d="M92 60C54 57 53 33 76 40C60 9 87 9 93 32C104 0 125 18 109 37C138 30 128 56 92 60ZM92 59Q82 46 76 40M92 59L93 32M92 59Q98 42 109 37"/></g>
+          <path d="M146 66C132 42 145 29 152 49C163 22 184 43 162 54C189 57 171 75 146 66ZM33 122C17 120 4 93 21 101C13 76 37 72 34 96C54 74 59 103 33 122ZM143 148C148 127 165 115 162 134C183 118 193 142 170 143C192 157 165 165 143 148Z"/>
+          <circle cx="66" cy="78" r="4"/><circle cx="119" cy="121" r="4"/><circle cx="16" cy="148" r="3"/><circle cx="131" cy="82" r="2"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <section id="welcome" aria-labelledby="to" hidden>
+    <div class="cover-decor" aria-hidden="true">
+      <svg class="twig"><use href="#sprig"/></svg><svg class="twig"><use href="#sprig"/></svg>
+      <i>✦</i><i>♡</i><i>✦</i><i>♡</i><i>✦</i><i>✦</i>
+    </div>
+    <p class="eyebrow ruled">To my favourite person in the world</p>
+    <h1 id="to">To <em>Hanah,</em></h1>
+    <p class="address hand">or should I say… <span id="petnames">Baby? Sayang? Manja?</span></p>
+    <p class="aside">Aiyoo, too many names already.</p>
+    <button id="envelope" aria-label="Open Adam’s envelope">
+      <span class="back"></span>
+      <span class="insert hand">Adam ♡ Hanah</span>
+      <span class="fold left"></span><span class="fold right"></span><span class="fold lower"></span>
+      <span class="flap"></span>
+      <span class="seal"><svg><use href="#heart"/></svg></span>
+      <span class="corner-date">20 · 12 · 26</span>
+    </button>
+    <p class="whisper">Whatever I call you, you’re still my favourite person.</p>
+    <button class="primary" id="open">Open this, sayang <svg class="icon" aria-hidden="true"><use href="#heart"/></svg></button>
+    <noscript>Turn on JavaScript to open the letter.</noscript>
+  </section>
+
+  <div id="book" hidden>
+    <div id="progress" aria-hidden="true"></div>
+    <audio id="audio" preload="none" loop></audio>
+    <button id="music" class="primary" hidden>♫ Play</button>
+    <p id="music-error" role="status" hidden>Our song couldn’t play this time.</p>
+    <header>
+      <div class="brand"><span>Adam</span><svg aria-hidden="true" class="icon"><use href="#heart"/></svg><span>Hanah</span></div>
+      <p class="eyebrow">A Little Corner of Us</p>
+    </header>
+    <main>
+      <section class="spread hero">
+        <div>
+          <p class="eyebrow">Since 20.06.2026, and counting.</p>
+          <h1 id="title" tabindex="-1">Six months,<br><em>countless memories,</em><br>and still choosing you.</h1>
+          <p class="hand">And somehow, you still give me butterflies.</p>
+        </div>
+        <div id="cover"></div>
+      </section>
+      <section class="band clock">
+        <p class="eyebrow">Our time together</p>
+        <div class="digits">
+          <div><span id="days">00</span>Days</div><div><span id="hours">00</span>Hours</div>
+          <div><span id="minutes">00</span>Minutes</div><div><span id="seconds">00</span>Seconds</div>
+        </div>
+        <p>Every second with you is another reason to be grateful.</p>
+        <p id="countdown" class="hand"></p>
+      </section>
+      <section class="spread">
+        <p class="eyebrow ruled">20 June — 20 December 2026</p>
+        <h2>How we <em>became us.</em></h2>
+        <div id="story"></div>
+      </section>
+      <section class="band">
+        <div class="spread">
+          <p class="eyebrow">Our album</p>
+          <h2>Little moments, <em>big feelings.</em></h2>
+          <p class="hand">Tap a picture, baby. I left you a note.</p>
+          <div id="album"></div>
+        </div>
+      </section>
+      <section class="spread">
+        <p class="eyebrow ruled">Things I love about you</p>
+        <h2>Six months, <em>six reasons.</em></h2>
+        <p class="hand">Turn each card over, sayang.</p>
+        <div id="reasons"></div>
+      </section>
+      <section class="band">
+        <div class="spread names">
+          <p class="eyebrow">So many names, yet only one person.</p>
+          <h2>What should I <em>call you today?</em></h2>
+          <button id="choose" aria-label="Pick another nickname"><svg aria-hidden="true"><use href="#heart"/></svg></button>
+          <div aria-live="polite"><h3 id="nickname"></h3><p id="nick-note"></p></div>
+          <p class="hand">Tap the heart for another one.</p>
+        </div>
+      </section>
+      <section class="spread" id="quiz">
+        <p class="eyebrow ruled">A little love quiz</p>
+        <h2>How well do <em>you know us?</em></h2>
+        <div class="paper quiz-sheet">
+          <p id="step" class="eyebrow"></p>
+          <h3 id="question" tabindex="-1"></h3>
+          <div id="options"></div>
+          <p id="feedback" role="status" class="hand"></p>
+          <button class="primary" id="next" hidden>Next question</button>
+        </div>
+      </section>
+      <section class="band">
+        <div class="spread">
+          <p class="eyebrow">From Adam, with love</p>
+          <h2>A letter <em>for you.</em></h2>
+          <article class="paper letter hand">
+            <button class="text-button" id="show-letter">Show full letter</button>
+            <div id="letter"></div>
+          </article>
+        </div>
+      </section>
+      <section id="ending" class="spread">
+        <div class="floaters" aria-hidden="true"></div>
+        <div id="invitation">
+          <p class="eyebrow ruled">From six months to forever</p>
+          <div id="vows">
+            <p>Six months ago, we became us.</p>
+            <p>Somewhere along the way, you became someone I want to share my future with.</p>
+            <p>I want more of our random conversations, our silly arguments, our late-night talks, our little adventures and all the ordinary days in between.</p>
+            <p>I want to see us grow, achieve our dreams and become better versions of ourselves together.</p>
+            <p class="hand">So, Hanah…</p>
+          </div>
+          <button id="skip" class="text-button">Read it all now</button>
+          <div id="proposal" hidden>
+            <h2 class="hand">How about we make it forever? ♡</h2>
+            <button id="forever" class="primary">Forever with you, baby ♡</button>
+            <button id="think" class="text-button">Hmm, forever tu lama tau…</button>
+            <div id="reply" hidden>
+              <p>I know, sayang. That’s exactly why I want to spend it with you.</p>
+              <button id="okay" class="primary">Okay fine, forever it is ♡</button>
+            </div>
+          </div>
+        </div>
+        <div id="celebration" hidden>
+          <h2 id="promise" tabindex="-1">Then forever it is, <em>my love.</em></h2>
+          <p>Through every high and low, every laugh and tear, every version of who we become, I hope we keep choosing each other.</p>
+          <p>Happy six months, my pretty girl.</p>
+          <p>I love you, Hanah.</p>
+          <p class="signature hand">Adam <span>∞</span> Hanah</p>
+          <p class="eyebrow">20.06.2026 — Forever</p>
+          <p class="hand">Six months was just our first chapter. I can’t wait to write the rest of our story with you.</p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>Two people, countless nicknames, one love story.</p>
+      <p>Made with love, a little bit of coding, and a whole lot of missing you.</p>
+      <button id="secret" aria-label="A little secret"><svg class="icon" aria-hidden="true"><use href="#heart"/></svg></button>
+      <p class="hand">If forever exists, I hope it looks a lot like us. ♡</p>
+    </footer>
+  </div>
+  <dialog id="viewer" aria-labelledby="caption">
+    <button id="close" aria-label="Close">×</button>
+    <div id="large"></div>
+    <h3 id="caption"></h3>
+    <p id="message"></p>
+    <div id="browse">
+      <button id="prev" aria-label="Previous picture">←</button>
+      <span id="position"></span>
+      <button id="forward" aria-label="Next picture">→</button>
+    </div>
+  </dialog>
+</body>
+</html>
