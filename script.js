@@ -12,7 +12,7 @@ function unlockScrapbook() {
 }
 gateForm.addEventListener("submit", event => {
   event.preventDefault();
-  const answer = gatePassword.value.trim().toLowerCase();
+  const answer = gatePassword.value.trim().toLocaleLowerCase("ms");
   if (answer === "baby" || answer === "sayang") {
     unlockScrapbook();
   } else {
