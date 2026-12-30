@@ -21,6 +21,12 @@ gateForm.addEventListener("submit", event => {
     gatePassword.select();
   }
 });
+document.querySelectorAll(".gate-choice").forEach(button => {
+  button.addEventListener("click", () => {
+    gatePassword.value = button.dataset.password;
+    unlockGate();
+  });
+});
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
 const two = n => String(n).padStart(2, "0");

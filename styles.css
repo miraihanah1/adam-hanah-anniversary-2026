@@ -12,6 +12,9 @@
 .gate-card label{font-size:14px;text-transform:uppercase;letter-spacing:.12em}
 .gate-card input{width:min(100%,360px);margin:auto;border:1px solid var(--rose);background:white;border-radius:6px;padding:13px;font:18px var(--sans);text-align:center}
 .gate-card input:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.gate-options{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gate-choice{border:1px solid var(--rose);border-radius:999px;padding:12px 10px;background:#fffdf7;font:20px var(--hand);color:var(--red)}
+.gate-choice:hover,.gate-choice:focus-visible{background:var(--pink)}
 body{margin:0;color:var(--ink);background:var(--ivory);font:18px/1.55 var(--sans);text-align:center;overflow-wrap:break-word}
 body::after{content:"";position:fixed;inset:0;z-index:9;pointer-events:none;background:url("grain.svg");opacity:.075;mix-blend-mode:multiply}
 h1,h2,h3,p{margin:0}
